@@ -1,1 +1,6 @@
-ewogICJtZXRhIjogewogICAgInRpdGxlIjogIuWfuuWFg+W+i+WKqOi/nuaOpeWZqCIsCiAgICAiZGVzY3JpcHRpb24iOiAi5oqK5Z+65YWD5b6L5Yqo77yIVG9rZW5SaHl0aG3vvInnmoTmqKHlnovmjqXlhaUgRFNI44CC6K6+572u6YeM5paw5aKe44CM5Z+65YWD5b6L5Yqo44CN6aG177ya6aG26YOo5piv6LSm5oi35L2Z6aKd5Y2h54mH77yI5Y+v55So6aKd5bqm44CB5YWF5YC85L2Z6aKd44CB6LWg6YCB5L2Z6aKd44CB5Ya757uT5LiO5qyg6LS577yM5Lul5Y+K5omL5Yqo5Yi35paw77yJ77yM5LiL6Z2i5pivIEFQSSBLZXkg5LiO5qih5Z6L5byA5YWz44CC5L2Z6aKd5Y+q6IO96YCa6L+H572R6aG156uv5Lya6K+d6K+75Y+W77yM5omA5Lul5Y2h54mH5o+Q5L6b5LiA5qyh55m75b2V77yb5a+G56CB5Y+q5Zyo5Li75py65L6n5o2i5Y+W5Lya6K+d44CB5LiN5Lya6KKr5L+d5a2Y77yM5bmz5Y+w5LiL5Y+R5Luk54mM5oiWIENvb2tpZSDpg73og73lpITnkIbjgILmqKHlnovosIPnlKjkvb/nlKggQVBJIEtlee+8jOi1sOagh+WHhiBPcGVuQUkg5YW85a655o6l5Y+j44CC5pS55a6M5a6/5Li75Luj56CB5ZCO6ZyA5Zyo5o+S5Lu26aG15YWz6Zet5YaN5ZCv55So5pys5o+S5Lu25omN5Lya6YeN6L295qih5Z2X44CCIgogIH0KfQo=
+{
+  "meta": {
+    "title": "基元律动连接器",
+    "description": "把基元律动（TokenRhythm）的模型接入 DSH。设置里新增「基元律动」页：顶部是账户余额卡片（可用额度、充值余额、赠送余额、冻结与欠费，以及手动刷新），下面是 API Key 与模型开关。余额只能通过网页端会话读取，所以卡片提供一次登录；密码只在主机侧换取会话、不会被保存，平台下发令牌或 Cookie 都能处理。模型调用使用 API Key，走标准 OpenAI 兼容接口。改完宿主代码后需在插件页关闭再启用本插件才会重载模块。"
+  }
+}
