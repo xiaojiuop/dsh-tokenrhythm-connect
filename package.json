@@ -1,59 +1,59 @@
 {
-  "name": "dsh-tokenrhythm-connect",
-  "displayName": "基元律动连接器",
-  "version": "0.1.0",
-  "description": "把基元律动（TokenRhythm）的多模型接入 DSH：模型目录、OpenAI 协议对话、设置卡片里的账户余额。",
-  "icon": "./assets/icon.svg",
-  "type": "module",
-  "main": "lib/index.js",
-  "exports": {
-    ".": {
-      "default": "./lib/index.js"
-    },
-    "./client": {
-      "default": "./client.js"
-    },
-    "./cordis.patch.yml": "./cordis.patch.yml",
-    "./package.json": "./package.json",
-    "./locale/*.json": "./locale/*.json",
-    "./icon": "./assets/icon.svg"
-  },
-  "files": [
-    "lib",
-    "client.js",
-    "cordis.patch.yml",
-    "locale",
-    "assets",
-    "README.md",
-    "LICENSE"
-  ],
-  "keywords": [
-    "dsh-plugin",
-    "deepseek-harness",
-    "tokenrhythm",
-    "基元律动",
-    "model-provider",
-    "openai-compatible"
-  ],
-  "engines": {
-    "node": ">=20"
-  },
-  "license": "MIT",
-  "author": "xiaojiuop",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/xiaojiuop/dsh-tokenrhythm-connect.git"
-  },
-  "bugs": {
-    "url": "https://github.com/xiaojiuop/dsh-tokenrhythm-connect/issues"
-  },
-  "homepage": "https://github.com/xiaojiuop/dsh-tokenrhythm-connect#readme",
-  "dsh": {
-    "bundle": {
-      "patch": "./cordis.patch.yml"
-    },
-    "client": {
-      "platform": "web"
-    }
-  }
+    "name":  "dsh-tokenrhythm-connect",
+    "displayName":  "基元律动连接器",
+    "version":  "0.1.1",
+    "description":  "把基元律动（TokenRhythm）的多模型接入 DSH：模型目录、OpenAI 协议对话、设置卡片里的账户余额。",
+    "icon":  "./assets/icon.svg",
+    "type":  "module",
+    "main":  "lib/index.js",
+    "exports":  {
+                    ".":  {
+                              "default":  "./lib/index.js"
+                          },
+                    "./client":  {
+                                     "default":  "./client.js"
+                                 },
+                    "./cordis.patch.yml":  "./cordis.patch.yml",
+                    "./package.json":  "./package.json",
+                    "./locale/*.json":  "./locale/*.json",
+                    "./icon":  "./assets/icon.svg"
+                },
+    "files":  [
+                  "lib",
+                  "client.js",
+                  "cordis.patch.yml",
+                  "locale",
+                  "assets",
+                  "README.md",
+                  "LICENSE"
+              ],
+    "keywords":  [
+                     "dsh-plugin",
+                     "deepseek-harness",
+                     "tokenrhythm",
+                     "基元律动",
+                     "model-provider",
+                     "openai-compatible"
+                 ],
+    "engines":  {
+                    "node":  "\u003e=20"
+                },
+    "license":  "MIT",
+    "author":  "xiaojiuop",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/xiaojiuop/dsh-tokenrhythm-connect.git"
+                   },
+    "bugs":  {
+                 "url":  "https://github.com/xiaojiuop/dsh-tokenrhythm-connect/issues"
+             },
+    "homepage":  "https://github.com/xiaojiuop/dsh-tokenrhythm-connect#readme",
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           },
+                "client":  {
+                               "platform":  "web"
+                           }
+            }
 }
